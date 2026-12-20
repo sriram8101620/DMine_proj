@@ -1,0 +1,13 @@
+[package]
+name = "dfs_cnot_env"
+description = "Exchange-only DFS CNOT synthesis environment: state, actions, transition, reward."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+faer.workspace = true
+
+[lints]
+workspace = true

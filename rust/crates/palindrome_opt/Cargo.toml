@@ -1,0 +1,10 @@
+[package]
+name = "palindrome_opt"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+dfs_cnot_env.workspace = true
+faer.workspace = true
+rand.workspace = true

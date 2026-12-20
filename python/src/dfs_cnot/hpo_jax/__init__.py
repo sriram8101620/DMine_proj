@@ -1,0 +1,3 @@
+N_QUBITS = 6
+DIM = 1 << N_QUBITS
+N_PAIRS = N_QUBITS - 1

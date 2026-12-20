@@ -1,0 +1,16 @@
+[package]
+name = "dfs_cnot_policy"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+burn.workspace = true
+rand.workspace = true
+dfs_cnot_env.workspace = true
+rand_distr = "0.4"
+tensorboard-rs = "0.5.9"
+
+[lints]
+workspace = true
