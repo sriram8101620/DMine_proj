@@ -6,7 +6,7 @@ Pairs are numbered 0..4 on the chain A3 A2 A1 B1 B2 B3. Pair k acts on qubits k 
 |---|---|
 | 3.2 MDP | `rust/crates/dfs_cnot_env` |
 | 3.1, 4.1 Palindromic sequences (Table 1) | `rust/crates/palindrome_opt` |
-| 3.2.1 HPPO (Table 2) | `rust/crates/dfs_cnot_policy`, `rust/configs/hppo_run1.json` to `hppo_run5.json` |
+| 3.2.1 HPPO | `rust/crates/dfs_cnot_policy` |
 | 3.2.1 HPO | `python/src/dfs_cnot/hpo_jax` |
 
 ## Palindromic sequences
